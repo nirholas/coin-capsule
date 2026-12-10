@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "coin-capsule"
-abstract: "Package a coin image, story, links, and launch configuration into one capsule."
+abstract: "Static browser tool that turns key: value lines describing a token (name, symbol, supply, decimals) into a SHA-256 hashed JSON envelope with a fixed four-step plan, and measures it against Solana's 4,096-byte v1 limit. It creates and launches nothing. Runs locally."
 repository-code: "https://github.com/nirholas/coin-capsule"
-url: "https://three.ws"
+url: "https://nirholas.github.io/coin-capsule/"
 authors:
   - name: three.ws
     website: "https://three.ws"
